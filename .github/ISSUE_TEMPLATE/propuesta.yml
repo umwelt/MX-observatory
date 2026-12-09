@@ -1,42 +1,118 @@
 name: Propuesta de mejora
-description: Sugiere una modificación fundamentada del observatorio.
+description: Propón un cambio concreto, localizable y verificable.
 title: "[Propuesta] "
 body:
   - type: markdown
     attributes:
-      value: "Las propuestas son públicas. No incluyas datos personales, credenciales ni información confidencial. El envío no modifica automáticamente el observatorio."
+      value: |
+        Una propuesta por asunto. No necesitas conocimientos técnicos para participar.
+        Identifica el área afectada y explica el cambio. Si detectas un error, aporta los datos necesarios para reproducirlo.
+        Las propuestas son públicas. No incluyas datos personales, credenciales ni información confidencial.
   - type: dropdown
     id: category
     attributes:
-      label: Tipo de propuesta
+      label: 1. Tipo de modificación
       options:
-        - Nuevo indicador
-        - Umbral de alerta
-        - Corrección de datos
-        - Metodología
-        - Diseño y accesibilidad
+        - Incorporar un indicador
+        - Corregir un dato o una serie estadística
+        - Corregir una fórmula o cálculo
+        - Modificar un umbral o regla de alerta
+        - Cambiar una fuente de datos
+        - Mejorar la metodología o interpretación
+        - Mejorar el diseño o la accesibilidad
         - Otro
+    validations:
+      required: true
+  - type: dropdown
+    id: target
+    attributes:
+      label: 2. Área o indicador afectado
+      description: Selecciona el objetivo principal de la modificación.
+      options:
+        - Inflación general
+        - Inflación subyacente
+        - Inflación de servicios
+        - Empleo formal IMSS
+        - Empleo en pequeños establecimientos
+        - Informalidad laboral
+        - Patrones registrados
+        - Pobreza laboral
+        - Ingreso laboral real
+        - Salario mínimo nominal o real
+        - Simulador de poder adquisitivo
+        - Sistema de alertas y velocímetros
+        - Comparaciones históricas
+        - Obtención y actualización automática de datos
+        - Interfaz y accesibilidad
+        - Nuevo indicador no incluido
+        - Metodología general u otra área
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: 3. Localización exacta
+      description: Indica la sección, tarjeta, gráfico, regla, fórmula o archivo afectado. Incluye el enlace y la línea de código si los conoces. No es necesario saber programar.
+      placeholder: "Ej. Inflación general > ¿Cómo se evalúa? > regla de alerta"
+    validations:
+      required: true
+  - type: input
+    id: period
+    attributes:
+      label: 4. Periodo o ámbito afectado
+      description: Indica el mes, trimestre, región, población o serie afectada, si corresponde.
+      placeholder: "Ej. Noviembre 2026, México nacional; no aplica si es un cambio general"
+  - type: textarea
+    id: current
+    attributes:
+      label: 5. Situación actual o error detectado
+      description: ¿Qué muestra o hace el observatorio actualmente? Si es un error, incluye el valor observado, los pasos para reproducirlo o la fórmula vigente.
+      placeholder: "Si es un indicador nuevo, describe la información que actualmente falta."
     validations:
       required: true
   - type: textarea
     id: proposal
     attributes:
-      label: ¿Qué cambiarías y por qué?
+      label: 6. Modificación propuesta y justificación
+      description: Explica exactamente qué cambiarías, por qué y qué resultado debería producir. Si propones otra fórmula, define las variables, unidades y periodo de referencia.
+      placeholder: |
+        Cambio propuesto:
+        Justificación:
+        Resultado esperado:
+        Fórmula alternativa (si aplica):
     validations:
       required: true
   - type: textarea
     id: evidence
     attributes:
-      label: Evidencia o fuentes
-      description: Enlaces oficiales, publicaciones o ejemplos reproducibles.
+      label: 7. Fuentes de datos y evidencia
+      description: Si dispones de ellas, aporta enlaces a INEGI, IMSS, Banxico, CONASAMI, publicaciones académicas u otras fuentes verificables. Incluye identificador de serie, tabla, fecha, unidad o página cuando sea posible.
+      placeholder: |
+        Fuente / enlace:
+        Serie o tabla:
+        Periodo y unidad:
+        Fecha de consulta:
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 8. Ejemplo numérico o prueba de verificación
+      description: Si se trata de una fórmula, dato o alerta incorrectos, indica los valores de entrada, el resultado actual, el resultado esperado y el cálculo que permite comprobarlo.
+      placeholder: |
+        Valores de entrada:
+        Resultado actual:
+        Resultado esperado:
+        Cálculo o procedimiento:
   - type: textarea
     id: impact
     attributes:
-      label: ¿Cómo comprobaríamos que mejora el observatorio?
+      label: 9. Impacto sobre el seguimiento histórico
+      description: ¿El cambio afecta únicamente a observaciones futuras o también a datos y alertas anteriores? ¿Cómo conservarías la comparabilidad?
   - type: checkboxes
     id: consent
     attributes:
-      label: Publicación
+      label: Publicación y revisión
       options:
-        - label: Entiendo que esta propuesta será pública y se revisará antes de cualquier implementación.
+        - label: Entiendo que mi propuesta será pública y no modificará automáticamente el observatorio.
+          required: true
+        - label: He evitado incluir datos personales, credenciales o información confidencial.
           required: true
