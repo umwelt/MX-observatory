@@ -1,0 +1,42 @@
+name: Propuesta de mejora
+description: Sugiere una modificación fundamentada del observatorio.
+title: "[Propuesta] "
+body:
+  - type: markdown
+    attributes:
+      value: "Las propuestas son públicas. No incluyas datos personales, credenciales ni información confidencial. El envío no modifica automáticamente el observatorio."
+  - type: dropdown
+    id: category
+    attributes:
+      label: Tipo de propuesta
+      options:
+        - Nuevo indicador
+        - Umbral de alerta
+        - Corrección de datos
+        - Metodología
+        - Diseño y accesibilidad
+        - Otro
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: ¿Qué cambiarías y por qué?
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Evidencia o fuentes
+      description: Enlaces oficiales, publicaciones o ejemplos reproducibles.
+  - type: textarea
+    id: impact
+    attributes:
+      label: ¿Cómo comprobaríamos que mejora el observatorio?
+  - type: checkboxes
+    id: consent
+    attributes:
+      label: Publicación
+      options:
+        - label: Entiendo que esta propuesta será pública y se revisará antes de cualquier implementación.
+          required: true
