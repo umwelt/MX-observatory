@@ -2,6 +2,7 @@ name: Actualizar y publicar observatorio
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     paths:
       - '.github/workflows/update.yml'
       - 'update.py'
@@ -9,19 +10,22 @@ on:
       - 'requirements.txt'
   schedule:
     - cron: '35 14 * * *'
-permissions:
-  actions: read
-  contents: write
-  pages: write
-  id-token: write
+permissions: {}
 concurrency:
   group: observatorio
   cancel-in-progress: false
 jobs:
   update:
+    if: github.repository == 'umwelt/MX-observatory' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      actions: read
+      pages: read
     steps:
       - uses: actions/checkout@v5
+        with:
+          persist-credentials: true
       - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
@@ -58,6 +62,7 @@ jobs:
           echo "::error::Pages artifact did not become visible"
           exit 1
   deploy:
+    if: github.repository == 'umwelt/MX-observatory' && github.ref == 'refs/heads/main'
     needs: update
     runs-on: ubuntu-latest
     environment:
