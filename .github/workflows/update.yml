@@ -1,0 +1,44 @@
+name: Actualizar y publicar observatorio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/update.yml'
+      - 'update.py'
+      - 'public/index.html'
+      - 'requirements.txt'
+  schedule:
+    - cron: '35 14 * * *'
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: observatorio
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - run: python update.py
+        env:
+          INEGI_TOKEN: ${{ secrets.INEGI_TOKEN }}
+          SERIES_MICRO: ${{ vars.SERIES_MICRO }}
+          SERIES_POVERTY: ${{ vars.SERIES_POVERTY }}
+          SERIES_INCOME: ${{ vars.SERIES_INCOME }}
+      - run: |
+          git config user.name 'observatorio-bot'
+          git config user.email 'observatorio-bot@users.noreply.github.com'
+          git add public/datos.json
+          git diff --cached --quiet || git commit -m 'Actualizar indicadores oficiales'
+          git push
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - uses: actions/deploy-pages@v4
