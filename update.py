@@ -17,7 +17,7 @@ def inegi(item):
     name,(code,freq)=item
     token=os.environ.get('INEGI_TOKEN','').strip()
     if not token: raise ValueError('Missing token')
-    for bank in ('BIE-BISE','BIE','BISE'):
+    for bank in ('BIE','BISE','BIE-BISE'):
         try:
             url=f'https://www.inegi.org.mx/app/api/indicadores/desarrolladores/jsonxml/INDICATOR/{code}/es/00/false/{bank}/2.0/{token}?type=json'
             ss=[s for s in get(url).json().get('Series',[]) if str(s.get('INDICADOR'))==code]
@@ -29,7 +29,7 @@ def inegi(item):
         m=re.fullmatch(r'(\d{4})/(\d{1,2})',str(o['TIME_PERIOD']))
         if not m: continue
         y,n=map(int,m.groups()); n=n*3 if freq=='T' else n
-        if not 1<=n<=12: continue
+        if not 1<=n<=12 or y<2023: continue
         try: v=float(o['OBS_VALUE'])
         except (ValueError,TypeError): continue
         if not math.isfinite(v): continue
@@ -47,16 +47,22 @@ def store(name,obs,url):
 def imss(k):
     y,m=map(int,k.split('-')); ny,nm=(y+1,1) if m==12 else (y,m+1)
     archive=f'https://www.imss.gob.mx/prensa/archivo/{ny:04d}{nm:02d}'
-    soup=BeautifulSoup(get(archive).text,'html.parser')
-    links=[a for a in soup.select('a[href]') if re.search(r'puestos de trabajo afiliados al instituto mexicano del seguro social',a.get_text(' ',strip=True),re.I)]
-    if not links: raise ValueError('Missing bulletin')
-    match=re.search(r'/prensa/archivo/\d{6}/\d+',links[0]['href'])
-    if not match: raise ValueError('Unknown link')
-    url='https://www.imss.gob.mx'+match.group()
+    url=None
+    for page in range(8):
+        soup=BeautifulSoup(get(archive+('?page='+str(page) if page else '')).text,'html.parser')
+        for a in soup.select('a[href]'):
+            match=re.search(r'/prensa/archivo/\d{6}/\d+',a['href'])
+            if not match: continue
+            context=' '.join((a.get_text(' ',strip=True),a.get('title',''),a.parent.get_text(' ',strip=True)))
+            if re.search(r'puestos de trabajo afiliados al instituto mexicano del seguro social',context,re.I):
+                url='https://www.imss.gob.mx'+match.group()
+                break
+        if url: break
+    if not url: raise ValueError('Missing bulletin')
     t=BeautifulSoup(get(url).text,'html.parser').get_text(' ',strip=True)
     months='enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre'.split()
     if not re.search(rf'{months[m-1]}\s+de\s+{y}',t,re.I): raise ValueError('Wrong period')
-    patterns={'jobs':r'([\d,]{8,12})\s*(?:\([^)]*\)\s*)?puestos de trabajo','employers':r'([\d,]{7,11})\s*(?:\([^)]*\)\s*)?patrones\s+(?:están|se encuentran|afiliados|registrados)'}
+    patterns={'jobs':r'([\d,]{8,12})\s*(?:\([^)]*\)\s*)?puestos de trabajo','employers':r'([\d,]{7,11})\s*(?:\([^)]*\)\s*)?patrones\b'}
     vals={}
     for name,p in patterns.items():
         a=[int(v.replace(',','')) for v in re.findall(p,t,re.I)]
@@ -68,7 +74,7 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
     fs={pool.submit(inegi,item):item[0] for item in config.items()}
     for f in concurrent.futures.as_completed(fs):
         try: store(*f.result())
-        except Exception as e: errors[fs[f]]=type(e).__name__+': consulta no completada'
+        except Exception as e: errors[fs[f]]=type(e).__name__+': '+(str(e) if isinstance(e,ValueError) else 'consulta no completada')
     months=[f'{y}-{m:02d}' for y in range(2024,2028) for m in range(1,13) if f'{y}-{m:02d}'<NOW.strftime('%Y-%m')]
     pending=[k for k in months if any(n not in data.get(k,{}) for n in ('jobs','employers')) or k==months[-1]]
     fs={pool.submit(imss,k):k for k in pending}
@@ -76,7 +82,7 @@ with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
         try:
             k,vs,url=f.result()
             for n,v in vs.items(): data.setdefault(k,{})[n]={'v':v,'url':url,'retrieved':NOW.isoformat()}
-        except Exception: errors['imss_'+fs[f]]='Comunicado no localizado o formato no reconocido'
+        except Exception as e: errors['imss_'+fs[f]]=str(e) if isinstance(e,ValueError) else 'Comunicado no accesible'
 for k,row in data.items():
     y,m=k.split('-')
     for n in ('jobs','employers'):
