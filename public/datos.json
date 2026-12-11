@@ -1,25 +1,25 @@
 {
   "version": 1,
-  "updated": "2026-12-09T15:29:22.885718+00:00",
+  "updated": "2026-12-11T07:16:01.204092+00:00",
   "data": {
     "2026-11": {
       "services": {
         "v": 4.14,
         "r": 4.49,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.65,
         "r": 4.43,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.88,
         "r": 3.8,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       }
     },
     "2026-10": {
@@ -27,25 +27,25 @@
         "v": 4.32,
         "r": 4.44,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 55.682831292668176,
         "r": 55.655124057442926,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.8,
         "r": 4.28,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.75,
         "r": 3.57,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 23088353,
@@ -59,25 +59,25 @@
         "v": 4.27,
         "r": 4.36,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.290482014211804,
         "r": 54.87989070914529,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.75,
         "r": 4.28,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.45,
         "r": 3.76,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22927276,
@@ -91,25 +91,25 @@
         "v": 4.33,
         "r": 4.4,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 55.04394009518507,
         "r": 54.825007936216615,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.88,
         "r": 4.23,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.26,
         "r": 3.57,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22798473,
@@ -123,25 +123,25 @@
         "v": 4.36,
         "r": 4.44,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 56.19622032462043,
         "r": 56.11715715940801,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.95,
         "r": 4.23,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.12,
         "r": 3.51,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       }
     },
     "2026-06": {
@@ -149,25 +149,25 @@
         "v": 4.49,
         "r": 4.62,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 55.019888721154715,
         "r": 54.76822210697385,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.03,
         "r": 4.24,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.37,
         "r": 4.32,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22779704,
@@ -181,25 +181,25 @@
         "v": 4.57,
         "r": 4.49,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 55.22527463458717,
         "r": 54.92052255845631,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.19,
         "r": 4.06,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.94,
         "r": 4.42,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       }
     },
     "2026-04": {
@@ -207,25 +207,25 @@
         "v": 4.52,
         "r": 4.56,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 55.18027614242844,
         "r": 54.67118403152959,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.26,
         "r": 3.93,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.45,
         "r": 3.93,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22748603,
@@ -239,25 +239,25 @@
         "v": 4.51,
         "r": 4.35,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.847369208007876,
         "r": 54.33769617817738,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.45,
         "r": 3.64,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.59,
         "r": 3.8,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22724680,
@@ -271,25 +271,25 @@
         "v": 4.45,
         "r": 4.64,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.764186083663574,
         "r": 54.510302770537514,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.5,
         "r": 3.65,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.02,
         "r": 3.77,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22691750,
@@ -303,25 +303,25 @@
         "v": 4.48,
         "r": 4.69,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.861145162081186,
         "r": 54.13660102579352,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.52,
         "r": 3.66,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.79,
         "r": 3.59,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22508972,
@@ -335,25 +335,25 @@
         "v": 4.35,
         "r": 4.94,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.63611619800321,
         "r": 53.6518246610888,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.33,
         "r": 3.65,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.69,
         "r": 4.21,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       }
     },
     "2025-11": {
@@ -361,25 +361,25 @@
         "v": 4.49,
         "r": 4.9,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.79325341516789,
         "r": 54.630964373289736,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.43,
         "r": 3.58,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.8,
         "r": 4.55,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       }
     },
     "2025-10": {
@@ -387,25 +387,25 @@
         "v": 4.44,
         "r": 4.98,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 55.655124057442926,
         "r": 54.131321043745835,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.28,
         "r": 3.8,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.57,
         "r": 4.76,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       }
     },
     "2025-09": {
@@ -413,25 +413,25 @@
         "v": 4.36,
         "r": 5.1,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.87989070914529,
         "r": 54.240016863154125,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.28,
         "r": 3.91,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.76,
         "r": 4.58,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       }
     },
     "2025-08": {
@@ -439,25 +439,25 @@
         "v": 4.4,
         "r": 5.18,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.825007936216615,
         "r": 54.30389124703211,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.23,
         "r": 4.0,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.57,
         "r": 4.99,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       }
     },
     "2025-07": {
@@ -465,25 +465,25 @@
         "v": 4.44,
         "r": 5.22,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 56.11715715940801,
         "r": 54.51606079660299,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.23,
         "r": 4.05,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.51,
         "r": 5.57,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 23591691,
@@ -497,25 +497,25 @@
         "v": 4.62,
         "r": 5.15,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.76822210697385,
         "r": 53.83821295564006,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.24,
         "r": 4.12999999999999,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.32,
         "r": 4.98,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22325666,
@@ -529,25 +529,25 @@
         "v": 4.49,
         "r": 5.22,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.92052255845631,
         "r": 54.44894633764409,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.06,
         "r": 4.21,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.42,
         "r": 4.69,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22372044,
@@ -561,25 +561,25 @@
         "v": 4.56,
         "r": 5.21,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.67118403152959,
         "r": 54.55573461463105,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.93,
         "r": 4.37,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.93,
         "r": 4.65,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22417668,
@@ -593,25 +593,25 @@
         "v": 4.35,
         "r": 5.37,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.33769617817738,
         "r": 54.30354944711377,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.64,
         "r": 4.55,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.8,
         "r": 4.42,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22465110,
@@ -625,25 +625,25 @@
         "v": 4.64,
         "r": 5.3,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.510302770537514,
         "r": 54.46756148611627,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.65,
         "r": 4.64,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.77,
         "r": 4.4,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22430931,
@@ -657,25 +657,25 @@
         "v": 4.69,
         "r": 5.25,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.13660102579352,
         "r": 54.11354976770616,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.66,
         "r": 4.76,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 3.59,
         "r": 4.88,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22311546,
@@ -689,25 +689,25 @@
         "v": 4.94,
         "r": 5.33,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 53.6518246610888,
         "r": 53.62685633609408,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.65,
         "r": 5.09,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.21,
         "r": 4.66,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22238379,
@@ -727,25 +727,25 @@
         "v": 4.9,
         "r": 5.28,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.630964373289736,
         "r": 54.73036228248937,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.58,
         "r": 5.3,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.55,
         "r": 4.32,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22643638,
@@ -765,25 +765,25 @@
         "v": 4.98,
         "r": 5.34,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.131321043745835,
         "r": 55.40583020983871,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.8,
         "r": 5.5,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.76,
         "r": 4.26,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22618942,
@@ -803,25 +803,25 @@
         "v": 5.1,
         "r": 5.23,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.240016863154125,
         "r": 54.3033453634336,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 3.91,
         "r": 5.76,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.58,
         "r": 4.45,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22480803,
@@ -841,25 +841,25 @@
         "v": 5.18,
         "r": 5.15,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.30389124703211,
         "r": 55.24899327705741,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.0,
         "r": 6.08,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.99,
         "r": 4.64,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22389835,
@@ -879,25 +879,25 @@
         "v": 5.22,
         "r": 5.24,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.51606079660299,
         "r": 55.71338538133121,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.05,
         "r": 6.64,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 5.57,
         "r": 4.79,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22331788,
@@ -917,25 +917,25 @@
         "v": 5.15,
         "r": 5.25,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 53.83821295564006,
         "r": 55.486488199947985,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.12999999999999,
         "r": 6.89,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.98,
         "r": 5.06,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22319444,
@@ -955,25 +955,25 @@
         "v": 5.22,
         "r": 5.43,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.44894633764409,
         "r": 55.16957178677009,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.21,
         "r": 7.39,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.69,
         "r": 5.84,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22348999,
@@ -993,25 +993,25 @@
         "v": 5.21,
         "r": 5.46,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.55573461463105,
         "r": 54.700334591748245,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.37,
         "r": 7.67,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.65,
         "r": 6.25,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22374202,
@@ -1031,25 +1031,25 @@
         "v": 5.37,
         "r": 5.71,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.30354944711377,
         "r": 54.98652959727054,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.55,
         "r": 8.09,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.42,
         "r": 6.85,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22289345,
@@ -1069,25 +1069,25 @@
         "v": 5.3,
         "r": 5.55,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.46756148611627,
         "r": 55.49459287082094,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.64,
         "r": 8.29,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.4,
         "r": 7.62,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       }
     },
     "2024-01": {
@@ -1095,25 +1095,25 @@
         "v": 5.25,
         "r": 5.51,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910409",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "informal": {
         "v": 54.11354976770616,
         "r": 54.815006462807844,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=444610",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "core": {
         "v": 4.76,
         "r": 8.45,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910407",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "inf": {
         "v": 4.88,
         "r": 7.91,
         "url": "https://www.inegi.org.mx/app/indicadores/?ind=910406",
-        "retrieved": "2026-12-09T15:29:22.885718+00:00"
+        "retrieved": "2026-12-11T07:16:01.204092+00:00"
       },
       "jobs": {
         "v": 22133407,
@@ -1130,22 +1130,28 @@
     }
   },
   "errors": {
+    "imss_2025-03": "Comunicado no localizado o formato no reconocido",
     "imss_2024-02": "Comunicado no localizado o formato no reconocido",
+    "imss_2025-02": "Comunicado no localizado o formato no reconocido",
+    "imss_2025-01": "Comunicado no localizado o formato no reconocido",
+    "imss_2025-04": "Comunicado no localizado o formato no reconocido",
+    "imss_2025-05": "Comunicado no localizado o formato no reconocido",
     "imss_2025-07": "Comunicado no localizado o formato no reconocido",
+    "imss_2025-06": "Comunicado no localizado o formato no reconocido",
     "imss_2025-08": "Comunicado no localizado o formato no reconocido",
-    "imss_2025-10": "Comunicado no localizado o formato no reconocido",
     "imss_2025-09": "Comunicado no localizado o formato no reconocido",
+    "imss_2025-10": "Comunicado no localizado o formato no reconocido",
     "imss_2025-11": "Comunicado no localizado o formato no reconocido",
-    "imss_2026-02": "Comunicado no localizado o formato no reconocido",
-    "imss_2026-03": "Comunicado no localizado o formato no reconocido",
     "imss_2025-12": "Comunicado no localizado o formato no reconocido",
+    "imss_2026-02": "Comunicado no localizado o formato no reconocido",
     "imss_2026-01": "Comunicado no localizado o formato no reconocido",
+    "imss_2026-03": "Comunicado no localizado o formato no reconocido",
     "imss_2026-04": "Comunicado no localizado o formato no reconocido",
-    "imss_2026-05": "Comunicado no localizado o formato no reconocido",
-    "imss_2026-07": "Comunicado no localizado o formato no reconocido",
     "imss_2026-06": "Comunicado no localizado o formato no reconocido",
-    "imss_2026-09": "Comunicado no localizado o formato no reconocido",
+    "imss_2026-07": "Comunicado no localizado o formato no reconocido",
+    "imss_2026-05": "Comunicado no localizado o formato no reconocido",
     "imss_2026-08": "Comunicado no localizado o formato no reconocido",
+    "imss_2026-09": "Comunicado no localizado o formato no reconocido",
     "imss_2026-10": "Comunicado no localizado o formato no reconocido",
     "imss_2026-11": "Comunicado no localizado o formato no reconocido",
     "micro": "Conector pendiente de serie oficial",
@@ -1154,8 +1160,8 @@
   },
   "results": {
     "services": "Datos recuperados; revisar definición y unidad de la serie",
-    "inf": "Datos recuperados; revisar definición y unidad de la serie",
+    "informal": "Datos recuperados; revisar definición y unidad de la serie",
     "core": "Datos recuperados; revisar definición y unidad de la serie",
-    "informal": "Datos recuperados; revisar definición y unidad de la serie"
+    "inf": "Datos recuperados; revisar definición y unidad de la serie"
   }
 }
